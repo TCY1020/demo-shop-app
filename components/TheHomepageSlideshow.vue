@@ -41,8 +41,6 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue'
-
 import keyboardImage1 from '~/assets/images/product/keyboard_1.jpg'
 import keyboardImage2 from '~/assets/images/product/keyboard_2.jpg'
 import keyboardImage3 from '~/assets/images/product/keyboard_3.jpg'

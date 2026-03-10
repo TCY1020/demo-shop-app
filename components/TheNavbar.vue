@@ -9,10 +9,15 @@
     <div class="flex flex-1 justify-evenly items-center navbar-title">
       <div class="search-icon" role="img" aria-label="search"></div>
       <div class="shopping-car-icon" role="img" aria-label="shopping-cart"></div>
-      <div class="user-icon" role="img" aria-label="user"></div>
+      <div class="user-icon" role="img" aria-label="user" @click="goToAccountPage"></div>
     </div>
   </div>
 </template>
+<script setup>
+  const goToAccountPage = async () =>{
+    await navigateTo('/account/login')
+  }
+</script>
 
 <style scoped>
 .navbar {
@@ -38,6 +43,7 @@
   background-color: #b6bec9;
   -webkit-mask: url('~/assets/images/icon/user.svg') center / contain no-repeat;
   mask: url('~/assets/images/icon/user.svg') center / contain no-repeat;
+  cursor: pointer;
 }
 
 .search-icon {
